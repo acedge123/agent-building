@@ -43,3 +43,5 @@ Compare models on the same acceptance cases. Divide total operating cost, includ
 Keep an access-controlled index with one row per repository. Record its purpose, owner, canonical entry point, contracts it owns, consumers, validation command, and last indexed commit. Publish a human-readable inventory and a machine-readable dependency graph. For each relationship, record its direction, evidence path, and whether it was inferred or verified. Shared package names alone are weak evidence.
 
 For a tool response change, an agent should be able to start at the schema owner, follow the map to the MCP wrapper and consuming app, then find the contract tests in each repo. Have a fresh agent try that walk before relying on the map. Refresh entries on relevant changes and periodically check for moved or archived repos. Filter the index to the reader's access and keep internal names, endpoints, and credentials out of public examples.
+
+Use the [cross-repository map template and worked example](repo-map-template.md) to document and test that walk.
