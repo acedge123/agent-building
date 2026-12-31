@@ -8,3 +8,4 @@ Practical guidance for teams building software that AI agents can use and decidi
 - [Agent Deployment Checklist](docs/agent-deployment-checklist.md) — Review permissions, evaluation results, monitoring, and rollback before launch.
 - [Bookmarked Practices for Building Agents](docs/bookmarked-agent-practices.md) — Source-linked guidance on harnesses, coding agents, and production readiness.
 - [Agent Harness Design Template](docs/agent-harness-design-template.md) — Record the decisions and evidence for a specific workflow.
+- [Cross-Repository Map Template](docs/repo-map-template.md) — Map dependencies and trace a schema change through an MCP tool to its consuming app and tests.
